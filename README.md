@@ -1,0 +1,1 @@
+# synaptix-2026_tech-abhi
